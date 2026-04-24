@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneaker Store</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f3f6;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #2874f0;
+  color: white;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.search input {
+  padding: 7px;
+  width: 300px;
+  border: none;
+}
+
+.cart {
+  cursor: pointer;
+}
+
+/* MENU */
+.menu {
+  background: white;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.menu a:hover {
+  color: #2874f0;
+}
+
+/* PRODUCT GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+button {
+  background: #fb641b;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: #172337;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">SneakerMart</div>
+  <div class="search">
+    <input type="text" placeholder="Search for products...">
+  </div>
+  <div class="cart">🛒 Cart: <span id="cartCount">0</span></div>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+  <a href="#">Men</a>
+  <a href="#">Women</a>
+  <a href="#">New Arrivals</a>
+  <a href="#">Sale</a>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h4>Nike Sneakers</h4>
+    <p class="price">₹4999</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h4>Adidas Shoes</h4>
+    <p class="price">₹5999</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h4>Puma Sneakers</h4>
+    <p class="price">₹2999</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h4>Reebok Shoes</h4>
+    <p class="price">₹3499</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+  <div>
+    <h3>About Us</h3>
+    <p>We sell premium sneakers at best prices.</p>
+  </div>
+
+  <div>
+    <h3>Help</h3>
+    <p>Payments</p>
+    <p>Shipping</p>
+    <p>Returns</p>
+  </div>
+
+  <div>
+    <h3>Contact</h3>
+    <p>Email: support@sneakermart.com</p>
+    <p>Phone: +91 9876543210</p>
+  </div>
+
+  <div>
+    <h3>Return & Exchange</h3>
+    <p>7 Days Easy Return Policy</p>
+  </div>
+
+</div>
+
+<script>
+function addToCart() {
+  let count = document.getElementById("cartCount");
+  count.innerText = parseInt(count.innerText) + 1;
+}
+</script>
+
+</body>
+</html>
